@@ -1,0 +1,23 @@
+
+{
+    "validCustomer": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "john@example.com",
+        "mobileNumber": "9876543210",
+        "address": "Mumbai",
+        "state": "Maharashtra",
+        "city": "Mumbai",
+        "pincode": "400001"
+    },
+    "secondCustomer": {
+        "firstName": "David",
+        "lastName": "Smith",
+        "email": "david@example.com",
+        "mobileNumber": "9876543211",
+        "address": "Pune",
+        "state": "Maharashtra",
+        "city": "Pune",
+        "pincode": "411001"
+    }
+}

@@ -1,0 +1,30 @@
+
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "resolveJsonModule": true,
+    "types": ["node"],
+
+    "skipLibCheck": true,
+    "noEmit": true,
+
+    "verbatimModuleSyntax": false,
+    "exactOptionalPropertyTypes": false
+  },
+  "include": [
+    "playwright.config.ts",
+    "tests/**/*.ts",
+    "auth/**/*.ts",
+    "pages/**/*.ts",
+    "fixtures/**/*.ts",
+    "config/**/*.ts",
+    "utils/**/*.ts"
+  ]
+}

@@ -1,0 +1,15 @@
+# Playwright authentication state
+playwright/.auth/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Playwright execution artifacts
+test-results/
+playwright-report/
+tests/browsers/
+
+# Dependencies
+node_modules/
